@@ -1,0 +1,14 @@
+.git
+.gitignore
+README.md
+.github
+node_modules
+.env
+*.log
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.venv
+venv
+*.egg-info
